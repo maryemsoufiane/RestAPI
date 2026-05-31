@@ -31,3 +31,8 @@ C:\Users\ELITEBOOK\Desktop\users\users\obj\Debug\net10.0\refint\users.dll
 C:\Users\ELITEBOOK\Desktop\users\users\obj\Debug\net10.0\users.pdb
 C:\Users\ELITEBOOK\Desktop\users\users\obj\Debug\net10.0\users.genruntimeconfig.cache
 C:\Users\ELITEBOOK\Desktop\users\users\obj\Debug\net10.0\ref\users.dll
+C:\Users\ELITEBOOK\Desktop\users\users\obj\Debug\net10.0\users.sourcelink.json
+C:\Users\ELITEBOOK\Desktop\users\users\bin\Debug\net10.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\ELITEBOOK\Desktop\users\users\bin\Debug\net10.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\ELITEBOOK\Desktop\users\users\bin\Debug\net10.0\Newtonsoft.Json.dll
+C:\Users\ELITEBOOK\Desktop\users\users\bin\Debug\net10.0\Newtonsoft.Json.Bson.dll
